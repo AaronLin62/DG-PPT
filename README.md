@@ -70,7 +70,7 @@ print(idx.query_values((5, 10)))  # [6, 7]
 |---|---|
 | `dynamic_gppt_v4.py` | **主程式**。分層索引、建樹、產生 token、搜尋、插入與刪除。不依賴 v2、v3 |
 | `hve.py` | SHVE(Lai et al. CCS 2018)與 ASHVE(EPRQ)的實作 |
-| `ashve_plus.py` | ASHVE+(G-PPT Definition 3)。也提供 `hve.py` 用到的共用元件:PRF `F`、`sym_enc`/`sym_dec`、`Ciphertext`、`Token` |
+| `ashve_plus.py(已棄用)` | ASHVE+(G-PPT Definition 3)。也提供 `hve.py` 用到的共用元件:PRF `F`、`sym_enc`/`sym_dec`、`Ciphertext`、`Token` |
 
 ### 原始 G-PPT 的程式(已修正)
 
